@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Salah Eddine Achtouk</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    padding:30px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:#111827;
+    border-radius:20px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 15px 40px rgba(0,0,0,0.3);
+}
+
+.left{
+    width:35%;
+    background:#1f2937;
+    color:white;
+    padding:40px 30px;
+    border-right:2px solid #00c896;
+}
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-bottom:15px;
+}
+
+.profile h1{
+    font-size:28px;
+}
+
+.job{
+    color:#dbeafe;
+    margin-top:5px;
+}
+
+.section{
+    margin-top:35px;
+}
+
+.section h2{
+    font-size:20px;
+    margin-bottom:15px;
+    border-bottom:2px solid rgba(255,255,255,0.4);
+    padding-bottom:8px;
+}
+
+.section p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+.right{
+    width:65%;
+    padding:50px;
+}
+
+.title{
+    font-size:28px;
+    color:#0f172a;
+    margin-bottom:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    border-left:4px solid #00c896;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#00e6a8;
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:10px 0;
+}
+
+.footer{
+    text-align:center;
+    margin-top:30px;
+}
+
+button{
+    background:#00c896;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <div class="profile">
+            <img src="photo.jpeg" alt="Photo">
+            <h1>Salah Eddine Achtouk</h1>
+            <p class="job">Étudiant en ispits</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>📞 0616371987</p>
+            <p>📧 salahachtouk26@gmail.com</p>
+            <p>📍 Tiznit, Maroc</p>
+        </div>
+
+        <div class="section">
+    <h2>Profil</h2>
+    <p>
+        Jeune diplômé du baccalauréat, motivé et sérieux,
+        passionné par l’apprentissage et le développement
+        de nouvelles compétences, notamment dans le domaine
+        de l’informatique et de la programmation.
+        Je suis prêt à apprendre et à acquérir
+        de l’expérience professionnelle.
+    </p>
+</div>
+        
+
+        <div class="section">
+            <h2>Langues</h2>
+            <p>🇲🇦 Arabe : courant</p>
+            <p>🇫🇷 Français : moyen </p>
+            <p>🇬🇧 Anglais : moyen</p>
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <h2 class="title">Curriculum Vitae</h2>
+
+        <div class="card">
+            <h3>🎓 Formation</h3>
+            <p>Baccalauréat obtenu en 2025</p>
+        </div>
+
+        <div class="card">
+            <h3>💼 Compétences</h3>
+            <ul>
+                <li>Travail en individuel</li>
+                
+                <li>Esprit de responsabilité</li>
+                <li>navigation internet</li>
+                <li>Apprentissage rapide</li>
+                <li>Connaissances de base en informatique</li>
+                <li>Débutant en programmation</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>⚽ Loisirs</h3>
+            <ul>
+                <li>Football</li>
+                <li>Natation</li>
+                <li>Play video games</li>
+                <li>montage et design</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <button onclick="window.print()">
+                Télécharger en PDF
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
